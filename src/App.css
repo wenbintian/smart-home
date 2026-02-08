@@ -1,0 +1,47 @@
+/* 隐藏滚动条但保持滚动功能 */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* 移动端优化 */
+@media (max-width: 640px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+/* 触摸反馈 */
+button, .cursor-pointer {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* 输入框聚焦样式 */
+input:focus, textarea:focus {
+  outline: none;
+}
+
+/* 图片加载占位 */
+img {
+  background-color: #f3f4f6;
+}
+
+/* 动画 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
